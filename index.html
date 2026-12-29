@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dar Atlas Imlil</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Family guesthouse in Imlil, Morocco. Rooms with mountain views, Berber breakfast and treks to Toubkal with your host as mountain guide.">
+<style>
+@font-face{font-family:"Reem Kufi";src:url(fonts/reem-kufi.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light;--sky:#2f8bee;--cobalt:#1637c4;--clay:#ef8a43;--leaf:#1c5f31;--rug:#c9103a;--ink:#101c3d;--mist:#e6effb;--wa:#0f7a43;--d:"Reem Kufi","Trebuchet MS",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:69px}
+body{margin:0;background:#fff;color:var(--ink);font:400 17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}img{display:block;max-width:100%;height:auto}
+h1,h2,h3,.bar p,.rl .h,#nav .br,.ft b,#tot{word-spacing:.12em}
+h2,h3{font-family:var(--d);font-weight:600;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.6vw,3.25rem)}h3{font-size:1.5rem}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}.s{padding-block:clamp(72px,10vw,128px)}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:11px 24px;border:0;border-radius:4px;font-weight:700;text-decoration:none;cursor:pointer;background:var(--cobalt);color:#fff;transition:background .2s,color .2s}
+.b:hover{background:var(--ink)}.b.wh{background:#fff;color:var(--cobalt)}.b.wh:hover{background:var(--ink);color:#fff}.b.wa{background:var(--wa)}.b.wa:hover{background:#0a5a31}
+.b svg,#fab svg{width:22px;height:22px;fill:currentColor;flex:none}
+.note{font-size:.875rem;line-height:1.5}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-2.960.78.79-2.890-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.140c-.25-.12-1.460-.72-1.690-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.14.17-.29.19-.53.06a6.700 6.700 0 0 1-3.350-2.930c-.25-.43.25-.4.72-1.340.08-.16.04-.3-.02-.42l-.76-1.820c-.2-.48-.4-.41-.56-.42h-.47a.92.92 0 0 0-.66.310 2.800 2.800 0 0 0-.87 2.070c0 1.220.89 2.400 1.010 2.560.13.17 1.750 2.670 4.240 3.740 1.570.68 2.190.74 2.980.62.48-.07 1.460-.6 1.670-1.170.2-.58.2-1.070.14-1.180-.06-.1-.22-.16-.47-.28Z"/></symbol></svg>
+
+<style>
+#nav{position:fixed;inset:0 0 auto;z-index:30;color:#fff;transition:background .3s,color .3s,box-shadow .3s}
+#nav.on{background:#fff;color:var(--ink);box-shadow:0 1px 0 #d5dff0}
+#nav .w{display:flex;align-items:center;gap:26px;height:70px}
+#nav a{text-decoration:none;font-weight:600;font-size:1rem;padding:10px 0}#nav a:not(.b):hover{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+#nav .br{font:600 1.4rem/1 var(--d);margin-right:auto;opacity:0;transition:opacity .3s}#nav.on .br{opacity:1}
+#lang{display:flex}#lang button{min-width:44px;min-height:44px;border:0;background:none;font-weight:700;cursor:pointer;border-bottom:3px solid transparent}#lang [aria-pressed=true]{border-color:currentColor}
+#nav .b{min-height:44px;padding:8px 18px}#nav:not(.on) .b{background:#fff;color:var(--cobalt)}
+@media(max-width:860px){#nav .lk{display:none}#nav .w{gap:10px}#nav .b{padding:8px 14px}}
+
+.hero{position:relative;height:100svh;min-height:620px;max-height:1100px;overflow:hidden;background:linear-gradient(#1c6fdc,#4fa4f6 38%,#a9d6fd 60%)}
+.hero h1{position:absolute;inset:var(--ty) 0 auto;text-align:center;font:600 var(--fs)/1 var(--d);color:#fff;letter-spacing:-.02em;white-space:nowrap;--fs:clamp(5.6rem,20.5vw,min(20rem,40svh));--ty:9svh}
+.hero h1 span{display:inline-block;animation:rise 1.5s cubic-bezier(.16,.8,.24,1) both .15s}
+@keyframes rise{from{transform:translateY(105%)}}
+.hero .fr{position:absolute;top:27svh;left:50%;width:max(100vw,calc(73svh*1.336));max-width:none;transform:translateX(-50%)}
+.hero .bar{position:absolute;inset:auto 0 0;background:var(--cobalt);color:#fff;padding-block:22px}
+.hero .bar .w{display:flex;align-items:center;gap:20px 40px;justify-content:space-between}
+.hero .bar p{font:500 clamp(1.3rem,2.3vw,1.8rem)/1.2 var(--d);max-width:26em;text-wrap:balance}
+.hero .bt{display:flex;gap:12px;flex:none}
+.hero .bt .ol{background:none;box-shadow:inset 0 0 0 2px #fff}.hero .bt .ol:hover{background:#fff;color:var(--cobalt)}
+@media(max-width:860px){.hero h1{--ty:calc(30.5svh - 7vw);--fs:min(21.5vw,11rem)}.hero .fr{left:0;transform:translateX(-27%)}.hero .bar .w{display:block}.hero .bt{margin-top:16px;flex-wrap:wrap}.hero .bt .b{flex:1 1 150px;padding-inline:10px;white-space:nowrap}}
+</style>
+<header id="nav"><div class="w">
+ <a class="br" href="#top">Dar Atlas</a>
+ <a class="lk" href="#guide" data-i="n1">Your guide</a><a class="lk" href="#climb" data-i="n2">The climb</a><a class="lk" href="#rooms" data-i="n3">Rooms</a><a class="lk" href="#find" data-i="n4">Find us</a>
+ <div id="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true" lang="en" aria-label="English">EN</button><button data-l="fr" aria-pressed="false" lang="fr" aria-label="Français">FR</button></div>
+ <a class="b" href="#book" data-i="n5">Book</a>
+</div></header>
+<main id="top">
+<section class="hero">
+ <h1><span>Dar Atlas</span></h1>
+ <img class="fr" src="img/house-front.webp" width="1182" height="885" alt="Dar Atlas guesthouse, orange walls and blue balconies above walnut trees, with the village and mountains behind" data-a="a1">
+ <div class="bar"><div class="w"><p data-i="h1">A family guesthouse in Imlil, run by a mountain guide.</p><div class="bt"><a class="b wh" href="#book" data-i="h2">Check dates</a><a class="b ol" href="#climb" data-i="h3">See the climb</a></div></div></div>
+</section>
+
+<style>
+.gd{display:grid;grid-template-columns:7fr 5fr;gap:clamp(28px,5vw,72px);align-items:center}
+.gd img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 50%}
+.gd p{margin-top:18px;max-width:34em}
+.gd .rule{margin-top:26px;padding:20px 22px;background:var(--mist);font-weight:500}
+.gd .b{margin-top:26px}
+@media(max-width:860px){.gd{grid-template-columns:1fr}}
+</style>
+<section class="s" id="guide"><div class="w gd">
+ <img src="img/guide.jpg" width="1058" height="797" alt="Selfie on the trail with three smiling hikers, mountains behind" data-a="a2">
+ <div><h2 data-i="g1">Your host is your mountain guide</h2>
+ <p data-i="g2">You sleep in his house, eat the breakfast his family makes, then leave on foot from the front door. The person who knows your room also knows the path.</p>
+ <p data-i="g3">He plans the walk around you: a few hours through the villages, or two days to the highest summit in North Africa. Arabic, English, French and Spanish are spoken at the house.</p>
+ <p class="rule" data-i="g4">Climbing Toubkal? A local guide is required, and passports are checked on the trail. Bring yours.</p>
+ <a class="b" href="#treks" data-i="g5">Choose a trek</a></div>
+</div></section>
+
+<style>
+#climb{height:640vh;position:relative;background:#8fc7f5}
+#cam{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+#sky,#stars,#night{position:absolute;inset:0}#stars{opacity:0}#night{background:#0a1440;opacity:0;pointer-events:none}
+#sun{position:absolute;left:62%;top:46%;width:34vmin;height:34vmin;margin:-17vmin;border-radius:50%;background:#fff3c4;opacity:0;box-shadow:0 0 120px 60px #ffdf9a}
+#world{position:absolute;top:0;left:62%;width:1180px;margin-left:-590px;will-change:transform}#world svg{display:block;width:100%;height:auto;overflow:visible}
+#info{position:absolute;left:max(20px,calc(50vw - 620px));top:50%;transform:translateY(-50%);width:min(400px,40vw);background:#fff;padding:28px 30px 26px}
+#alt{font:600 clamp(3rem,6vw,4.7rem)/1 var(--d);color:var(--cobalt);font-variant-numeric:tabular-nums;white-space:nowrap}
+#info h2{font-size:1.5rem;margin-top:14px}#info h3{margin-top:14px}#info p{margin-top:8px}
+#dots{display:flex;gap:6px;margin-top:20px}#dots button{flex:1;height:44px;border:0;background:none;padding:0;cursor:pointer}#dots button::before{content:"";display:block;height:6px;background:#cfdcf2;transition:background .3s}#dots button.on::before{background:var(--rug)}
+@media(max-width:860px){#world{left:50%;width:900px;margin-left:-450px}#info{left:12px;right:12px;width:auto;top:auto;bottom:12px;transform:none;padding:18px 20px 8px}#info p{font-size:1rem;line-height:1.45;min-height:4.4em}#info h3{margin-top:6px;font-size:1.3rem}#alt{font-size:2.7rem}#dots{margin-top:8px}#sun{left:50%;top:40%}}
+</style>
+<section id="climb" aria-label="The climb from Dar Atlas to the summit of Toubkal" data-a="a3"><div id="cam">
+ <div id="sky"></div><svg id="stars" width="100%" height="100%" aria-hidden="true"></svg><div id="sun"></div>
+ <div id="world" aria-hidden="true"></div><div id="night"></div>
+ <div id="info"><div id="alt">1,740 m</div><h3 id="st"></h3><p id="sp"></p><div id="dots"></div></div>
+</div></section>
+
+<style>
+#treks{background:var(--cobalt);color:#fff}#treks :focus-visible{outline-color:#fff}
+.tk{margin-top:44px;border-top:2px solid #ffffff66}
+.tk li{display:grid;grid-template-columns:3.4fr 5fr 2.4fr auto;gap:12px 32px;align-items:center;padding:26px 0;border-bottom:2px solid #ffffff66}
+.tk h3{font-size:clamp(1.5rem,2.6vw,2rem)}.tk .m{font-weight:600}
+#treks .note{margin-top:22px}
+@media(max-width:860px){.tk li{grid-template-columns:1fr}.tk .b{justify-self:start}}
+</style>
+<section class="s" id="treks"><div class="w"><h2 data-i="t1">Three ways to walk from here</h2>
+ <ul class="tk">
+ <li><h3 data-i="t2">Valley day walk</h3><p data-i="t3">Orchards, terraces and Berber villages around Imlil, back at the house for dinner.</p><p class="m" data-i="t4">One day, easy to moderate, all year</p><button class="b wh" data-trek="day" data-i="t5">Add to my stay</button></li>
+ <li><h3 data-i="t6">Village to village</h3><p data-i="t7">Over the passes between neighbouring valleys, with a night away in a village on the way.</p><p class="m" data-i="t8">Two days, moderate, best March to November</p><button class="b wh" data-trek="village" data-i="t5">Add to my stay</button></li>
+ <li><h3 data-i="t9">Toubkal summit</h3><p data-i="t10">Walk to the refuge on day one, reach 4,167 m on the morning of day two, then come home.</p><p class="m" data-i="t11">Two days, demanding, best in late spring and early autumn. Crampons and ice axe in winter.</p><button class="b wh" data-trek="toubkal" data-i="t5">Add to my stay</button></li>
+ </ul><p class="note" data-i="t12">Suggested treks for this preview. The host confirms routes and gives the price for your dates and group.</p>
+</div></section>
+
+<style>
+.rm{display:grid;grid-template-columns:6fr 6fr;gap:clamp(24px,4vw,60px);margin-top:44px;align-items:stretch}
+.ph{position:relative;min-height:420px;overflow:hidden;background:var(--mist)}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;clip-path:inset(0 0 100% 0);transition:clip-path .7s cubic-bezier(.6,0,.2,1);z-index:1}.ph img.on{clip-path:inset(0);z-index:2}.ph img.was{clip-path:inset(0);z-index:0;transition:none}
+.rl{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+.rl li{border-bottom:2px solid var(--ink)}
+.rl .h{display:flex;width:100%;gap:16px;justify-content:space-between;align-items:baseline;text-align:left;border:0;background:none;padding:20px 0;cursor:pointer;font:600 1.45rem/1.15 var(--d)}
+.rl .h b{flex:none;font-weight:600;color:var(--rug);white-space:nowrap}
+.rl .h b{transition:opacity .2s}.rl .on .h b{opacity:0}
+.rl .bd{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s;visibility:hidden}.rl .on .bd{grid-template-rows:1fr;visibility:visible}.rl .bd>div{overflow:hidden}
+.rl .bd ul{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}.rl .bd li{border:0;background:var(--mist);padding:4px 12px;font-weight:500;font-size:1rem}
+.rl .b{margin:0 0 24px 3px}.rl .pr{font:600 2.6rem/1 var(--d);color:var(--rug);display:flex;align-items:center;gap:12px}.rl .pr span{flex:none}.rl .pr small{font:500 1rem/1.35 Figtree,sans-serif;color:var(--ink)}
+.all{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:36px;font-weight:600}
+@media(max-width:860px){.rm{grid-template-columns:1fr}.ph{min-height:0;aspect-ratio:4/3}}
+</style>
+<section class="s" id="rooms"><div class="w"><h2 data-i="r1">Rooms that look at the mountains</h2>
+ <div class="rm"><div class="ph" id="ph">
+  <img class="on" src="img/double.jpg" alt="Double bed with red and black cover, lanterns and a Berber rug on the wall" data-a="a4"><img src="img/twin.jpg" alt="Four views of a twin room with red, blue, green and purple covers" data-a="a5"><img src="img/terrace.jpg" alt="Terrace of the house over the Imlil valley" data-a="a6"></div>
+ <ul class="rl" id="rl">
+  <li class="on"><button class="h" aria-expanded="true"><span data-i="r2">Deluxe room with balcony</span><b data-p="96">€96</b></button><div class="bd"><div><p class="pr"><span data-p="96">€96</span> <small data-i="r3">a night for 2, taxes included (usual price €120)</small></p><ul><li data-i="f1">Double or twin beds</li><li data-i="f2">Balcony</li><li data-i="f3">Private bathroom</li><li data-i="f4">Mountain view</li><li data-i="f5">Air conditioning</li></ul><button class="b" data-room="deluxe" data-i="r4">Request this room</button></div></div></li>
+  <li><button class="h" aria-expanded="false"><span data-i="r5">Double or twin room</span><b data-p="65">€65</b></button><div class="bd"><div><p class="pr"><span data-p="65">€65</span> <small data-i="r11">a night for 2 (example price)</small></p><p data-i="r7" style="margin-top:12px">A simple, warm room for two after a day on the trail.</p><ul><li data-i="f1">Double or twin beds</li><li>12 m²</li><li data-i="f6">2 guests</li></ul><button class="b" data-room="standard" data-i="r4">Request this room</button></div></div></li>
+  <li><button class="h" aria-expanded="false"><span data-i="r8">Family room</span><b data-p="120">€120</b></button><div class="bd"><div><p class="pr"><span data-p="120">€120</span> <small data-i="r12">a night for 4 (example price)</small></p><p data-i="r9" style="margin-top:12px">One double bed and two single beds, so four can share.</p><ul><li>18 m²</li><li data-i="f7">4 guests</li><li data-i="f8">Children welcome</li></ul><button class="b" data-room="family" data-i="r4">Request this room</button></div></div></li>
+ </ul></div>
+ <div class="all"><span data-i="s1">Free Wi-Fi</span><span data-i="s2">Rooftop terrace</span><span data-i="s3">Garden</span><span data-i="s4">Restaurant</span><span data-i="s5">Parking</span><span data-i="s6">Airport shuttle (paid)</span><span data-i="s7">Check-in from 12:00</span></div>
+ <p class="note" style="margin-top:18px" data-i="r10">The Deluxe price is the one shown on Booking.com on 29 December 2026. The other two are example prices for this preview.</p>
+</div></section>
+
+<style>
+#table{background:var(--clay);overflow:clip}
+.tb{display:grid;grid-template-columns:4.4fr 6fr;align-items:center}
+.tb .t{padding:clamp(48px,6vw,90px) clamp(20px,5vw,72px) clamp(48px,6vw,90px) max(20px,calc(50vw - 620px))}
+.tb .t p{margin-top:18px;font-weight:500}
+.pl{position:relative;aspect-ratio:969/885;background:url(img/breakfast.jpg) center/cover}
+.pl button{position:absolute;width:44px;height:44px;margin:-22px;border:0;background:none;cursor:pointer;padding:0}
+.pl button::before{content:"";position:absolute;inset:11px;border-radius:50%;background:#fff;border:6px solid var(--cobalt);transition:inset .2s}.pl button:hover::before,.pl button.on::before{inset:7px}
+.pl span{position:absolute;bottom:42px;left:50%;translate:-50% 6px;background:var(--cobalt);color:#fff;font-weight:600;font-size:1rem;padding:5px 12px;white-space:nowrap;opacity:0;transition:opacity .2s,translate .2s;pointer-events:none}
+.pl button:is(:hover,:focus-visible,.on){z-index:3}.pl button:is(:hover,:focus-visible,.on) span{opacity:1;translate:-50% 0}.pl .r span{left:auto;right:0;translate:0 6px}.pl .r:is(:hover,:focus-visible,.on) span{translate:0 0}.pl .l span{left:0;translate:0 6px}.pl .l:is(:hover,:focus-visible,.on) span{translate:0 0}
+@media(max-width:860px){.tb{grid-template-columns:1fr}}
+</style>
+<section id="table"><div class="tb"><div class="t"><h2 data-i="b1">A Berber breakfast before the climb</h2><p data-i="b2">Warm breads, eggs, honey, olives and mint tea, served in the salon or on the terrace. Guests say it keeps them going well into the day.</p><p data-i="b3">The restaurant also cooks lunch and dinner, with vegetarian, vegan and halal dishes. Tell us in the morning if you will be hungry in the evening.</p></div>
+ <div class="pl" id="pl" role="group" aria-label="Breakfast table: touch a dish to see its name" data-a="a7"></div></div></section>
+
+<style>
+#house{background:var(--leaf);color:#fff;overflow:clip}#house :focus-visible{outline-color:#fff}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}.ar{flex:none;display:flex;gap:10px}.ar button{flex:none;width:50px;height:50px;border:2px solid #fff;background:none;cursor:pointer;border-radius:4px;display:grid;place-items:center}.ar button:hover{background:#fff;color:var(--leaf)}.ar svg{width:22px;fill:none;stroke:currentColor;stroke-width:2.4}
+.gl{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:40px;padding-inline:max(20px,calc(50vw - 620px));scroll-padding-inline:max(20px,calc(50vw - 620px));scrollbar-width:none}
+.gl figure{flex:none;scroll-snap-align:start}.gl img{height:min(62svh,540px);width:auto;max-width:86vw;object-fit:cover}.gl figcaption{margin-top:12px;font-weight:500}
+</style>
+<section class="s" id="house"><div class="w hd"><h2 data-i="v1">The house and its valley</h2><div class="ar"><button id="pv" aria-label="Previous photo" data-a="a8"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><button id="nx" aria-label="Next photo" data-a="a9"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div></div>
+ <div class="gl" id="gl" tabindex="0" aria-label="Photos" >
+ <figure><img src="img/terrace.jpg" width="628" height="627" alt=""><figcaption data-i="c1">The terrace in autumn</figcaption></figure>
+ <figure><img src="img/valley.jpg" width="884" height="885" alt=""><figcaption data-i="c2">Villages of the Imlil valley</figcaption></figure>
+ <figure><img src="img/path.jpg" width="683" height="885" alt=""><figcaption data-i="c3">The garden path to the door</figcaption></figure>
+ <figure><img src="img/peak.jpg" width="864" height="885" alt=""><figcaption data-i="c4">Winter evening, snow above the walnut trees</figcaption></figure>
+ <figure><img src="img/steps.jpg" width="661" height="885" alt=""><figcaption data-i="c5">Stone steps beside the house</figcaption></figure>
+ <figure><img src="img/orchard.jpg" width="884" height="885" alt=""><figcaption data-i="c6">Orchards in early summer</figcaption></figure>
+ <figure><img src="img/table.jpg" width="1182" height="885" alt=""><figcaption data-i="c7">The table is ready</figcaption></figure>
+ </div></section>
+
+<style>
+.fd{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,72px);align-items:center}
+.fd p{margin:18px 0 26px}.fd svg{width:100%;height:auto;font:600 20px Figtree,sans-serif}
+#rt{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.4s ease-out}.in #rt{stroke-dashoffset:0}
+.sc{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:clamp(56px,8vw,96px)}
+.sc a{display:flex;flex-wrap:wrap;align-items:center;gap:6px 24px;padding:28px 30px;background:var(--mist);text-decoration:none;font-weight:600}.sc a:hover{background:#d3e3f9}.sc b{font:600 clamp(3.4rem,7vw,5.4rem)/1 var(--d);color:var(--cobalt)}.sc span{flex:1 1 150px}
+@media(max-width:860px){.fd,.sc{grid-template-columns:1fr}}
+</style>
+<section class="s" id="find"><div class="w"><div class="fd" id="fd"><div><h2 data-i="d1">How to find the house</h2><p data-i="d2">Dar Atlas is in Douar Ait Souka, about 15 minutes on foot from the centre of Imlil. The last part is a short path up from the road. Send a WhatsApp when you reach Imlil so the family knows you are coming.</p><a class="b" href="https://www.google.com/maps/search/?api=1&query=Dar+Atlas+Imlil&query_place_id=ChIJVVVVlV4OsA0RE4_-dxqqZRU" target="_blank" rel="noopener" data-i="d3">Open in Google Maps</a></div>
+ <svg viewBox="0 0 700 380" role="img" aria-label="Route from Marrakech to Imlil, then on foot to Dar Atlas" data-a="a10"><path d="M0 380V262l90-38 80 24 95-70 70 36 86-104 60 46 74-112 62 74 83-34v296z" fill="#c9ddf8"/><path d="M0 380v-62l140-30 150 26 150-60 130 34 130-62v154z" fill="#1c5f31"/><path id="rt" pathLength="1" d="M60 330C170 350 190 270 290 292s120 30 160-28 60-20 80-60 30-30 40-62" fill="none" stroke="#c9103a" stroke-width="7" stroke-linecap="round"/><g fill="#fff" stroke="#c9103a" stroke-width="6"><circle cx="60" cy="330" r="11"/><circle cx="450" cy="264" r="11"/></g><path d="M546 146v-40h52v40zM546 100h52" fill="#ef8a43" stroke="#101c3d" stroke-width="4"/><path d="M565 146v-22h14v22" fill="#1637c4"/>
+ <g fill="#fff"><text x="46" y="368">Marrakech</text><text x="466" y="300">Imlil</text><text x="200" y="345" data-i="d4">66 km by road</text></g><g fill="#101c3d"><text x="528" y="84">Dar Atlas</text></g><text x="566" y="206" fill="#101c3d" data-i="d5">15 min on foot</text></svg></div>
+ <div class="sc"><a href="https://www.google.com/maps/search/?api=1&query=Dar+Atlas+Imlil&query_place_id=ChIJVVVVlV4OsA0RE4_-dxqqZRU" target="_blank" rel="noopener"><b data-n="4.6">4.6</b><span data-i="e1">out of 5 on Google, 297 reviews. Read them</span></a><a href="https://www.tripadvisor.com/Hotel_Review-g488109-d5035648-Reviews-Dar_Atlas-Imlil_Marrakech_Safi.html" target="_blank" rel="noopener"><b data-n="4.8">4.8</b><span data-i="e2">out of 5 on Tripadvisor, 77 reviews. Read them</span></a></div>
+</div></section>
+
+<style>
+#book{background:var(--sky);background:linear-gradient(#1c6fdc,#2f8bee)}
+#book h2,#book .ld{color:#fff}#book .ld{margin-top:14px;font-weight:500;max-width:38em}
+.bk{display:grid;grid-template-columns:7fr 5fr;margin-top:40px;background:#fff}
+#f{padding:clamp(22px,4vw,44px);display:grid;align-content:start;grid-template-columns:1fr 1fr;gap:20px}
+#f label,#f .lb{display:block;font-weight:600;margin-bottom:6px}#f input,#f select{width:100%;height:50px;border:2px solid #a9badb;border-radius:4px;background:#fff;padding:0 12px;font-size:1rem}#f input:focus,#f select:focus{border-color:var(--cobalt)}
+.sp{display:flex}.sp button{flex:none;width:50px;height:50px;border:0;border-radius:4px;background:var(--mist);font-size:1.4rem;font-weight:700;cursor:pointer}#f .sp input{border:0;text-align:center;font-weight:700}
+.bw{background:var(--mist);padding:clamp(22px,4vw,44px);display:flex;flex-direction:column;gap:16px}
+#msg{background:#d6f7d0;border-radius:14px 14px 0 14px;padding:16px 18px;white-space:pre-line;overflow-wrap:anywhere}#tot{font:600 1.35rem/1.3 var(--d)}#er{color:#a80a2e;font-weight:600}#er:empty{display:none}
+@media(max-width:860px){.bk{grid-template-columns:1fr}}@media(max-width:460px){#f{grid-template-columns:1fr}}
+</style>
+<section class="s" id="book"><div class="w"><h2 data-i="k1">Ask for your dates</h2><p class="ld" data-i="k2">Fill this in and your request opens in WhatsApp, ready to send. The family replies to confirm the room and the price.</p>
+ <div class="bk"><form id="f" novalidate>
+ <div><label for="ci" data-i="k3">Arrival</label><input type="date" id="ci"></div><div><label for="co" data-i="k4">Departure</label><input type="date" id="co"></div>
+ <div><label for="gu" data-i="k5">Guests</label><div class="sp"><button type="button" id="gm" aria-label="Fewer guests" data-a="a11">−</button><input id="gu" value="2" inputmode="numeric" readonly><button type="button" id="gp" aria-label="More guests" data-a="a12">+</button></div></div>
+ <div><label for="nm" data-i="k6">Your name</label><input id="nm" autocomplete="name"></div>
+ <div><label for="ro" data-i="k7">Room</label><select id="ro"></select></div><div><label for="tr" data-i="k8">Trek</label><select id="tr"></select></div>
+ </form><div class="bw"><div id="msg" aria-live="polite"></div><p id="tot"></p><p id="er" role="alert"></p><a class="b wa" id="go" href="https://wa.me/212676738329" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg><span data-i="k9">Open in WhatsApp</span></a><p class="note"><span data-i="k10">Or write to</span> daratlasimlil@gmail.com</p></div></div>
+</div></section>
+</main>
+
+<style>
+footer{background:var(--ink);color:#fff;padding-bottom:96px}footer :focus-visible{outline-color:#fff}
+.rug{height:44px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='88' height='44'%3E%3Cpath fill='%23c9103a' d='M0 0h88v44H0z'/%3E%3Cpath fill='%23101c3d' d='M44 2l40 20-40 20L4 22z'/%3E%3Cpath fill='%23ef8a43' d='M44 9l26 13-26 13-26-13z'/%3E%3Cpath fill='%23fff' d='M44 16l12 6-12 6-12-6z'/%3E%3Cpath fill='%23ef8a43' d='M0 12l20 10L0 32zM88 12L68 22l20 10z'/%3E%3C/svg%3E") center/88px 44px}
+.ft{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding-top:52px}.ft b{font:600 2.4rem/1 var(--d);display:block;margin-bottom:12px}.ft a{display:inline-block;padding:7px 0}footer .note{margin-top:40px;padding-top:20px;border-top:1px solid #ffffff55}
+#fab{position:fixed;right:18px;bottom:18px;z-index:25;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;transition:transform .3s,opacity .3s}#fab svg{width:32px;height:32px}#fab.hid{transform:scale(.4);opacity:0;pointer-events:none}
+@media(max-width:700px){.ft{grid-template-columns:1fr}}
+</style>
+<footer><div class="rug"></div><div class="w"><div class="ft"><div><b>Dar Atlas</b><p data-i="o1">Guesthouse and Berber restaurant<br>Douar Ait Souka, Imlil 42152, Morocco</p></div><div><a href="tel:+212676738329">+212 676 738 329</a><br><a href="mailto:daratlasimlil@gmail.com">daratlasimlil@gmail.com</a></div><div><a href="https://www.instagram.com/daratlas_imlil/" target="_blank" rel="noopener">Instagram</a><br><a href="https://www.facebook.com/daratlasguesthouse/" target="_blank" rel="noopener">Facebook</a></div></div>
+<p class="note" data-i="o2">Website preview prepared by Max Reach for the owner's approval. Texts, rooms, prices and photos will be confirmed before launch.</p></div></footer>
+<a id="fab" href="https://wa.me/212676738329" target="_blank" rel="noopener" aria-label="Write to Dar Atlas on WhatsApp" data-a="a13"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+<script src="app.js"></script>
+</body>
+</html>
